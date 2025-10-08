@@ -62,15 +62,6 @@ I love transforming ideas into visually appealing and functional interfaces that
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shumaila1641&show_icons=true&theme=tokyonight" alt="Shumaila's GitHub Stats" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shumaila1641&layout=compact&theme=tokyonight" alt="Top Languages" height="160"/>
-</p>
-
----
-
 ### 🤝 Connect With Me
 
 <p align="center" style="margin-top: 20px;">
@@ -85,8 +76,11 @@ I love transforming ideas into visually appealing and functional interfaces that
 
 ---
 
- <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=NabilaKhan211&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views" />
-</p> 
+<p align="center">
+  <a href="https://github.com/Shumaila1641">
+    <img src="https://komarev.com/ghpvc/?username=Shumaila1641&label=✨%20Profile%20Visits&color=6f42c1&style=for-the-badge" alt="Profile Views" />
+  </a>
+</p>
+
 
 
