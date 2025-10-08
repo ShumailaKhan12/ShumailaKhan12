@@ -23,19 +23,13 @@ I'm a passionate **Front-End Developer** with 1+ years of experience building re
 ---
 
 ### 🚀 Skills
-- 💻 Languages: JavaScript (ES6+), HTML, CSS, Python (basic)
+- 💻 Languages: JavaScript (ES6+), HTML, CSS,
 - ⚛️ Frameworks/Libraries: React.js, Bootstrap, Tailwind CSS
-- 🧩 Tools: Git, VS Code, Render, Netlify
+- 🧩 Tools: Git, Github, VS Code, Render, Netlify
 - 🌐 APIs: RESTful APIs, Axios, Fetch
 
 ---
 
-### 📂 Projects
-- 🥗 **Food Fusion** – A responsive food ordering app with dynamic data and pagination.
-- 🐐 **Rumeno** – Goat management dashboard with CRUD operations using React Hook Form and API integration.
-- 🎮 **Galaxy Campaign** – Interactive dashboard with animations and progress tracking using GSAP.
-
----
 
 ### 🌱 Currently Learning
 - TypeScript and Next.js
@@ -43,7 +37,6 @@ I'm a passionate **Front-End Developer** with 1+ years of experience building re
 ---
 
 ### 📫 Connect With Me
-- 💼 [LinkedIn](https://www.linkedin.com/in/your-linkedin/)
-- 🌐 [Portfolio](https://your-portfolio-link/)
-- 📧 Email: your-email@example.com
+- 💼 [LinkedIn](https://www.linkedin.com/in/shumaila-khan-8a242a293/)
+- 📧 Email: shumaila1641@gmail.com
 
