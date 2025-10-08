@@ -16,7 +16,7 @@ Here are some ideas to get you started:
 
 <!-- Banner or Introduction Section -->
 <h1 align="center">👋 Heyy, I'm <span style="color:#4CAF50;">Shumaila Khan</span></h1>
-<h3 align="center">💻 Front-End Developer | React.js Developer | UI/UX Learner</h3>
+<h3 align="center">💻 Front-End Developer | React.js Developer </h3>
 
 ---
 
