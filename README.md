@@ -15,8 +15,8 @@ Here are some ideas to get you started:
 -->
 
 <!-- Banner or Introduction Section -->
-<h1 align="center">👋 Hi, I'm <span style="color:#4CAF50;">Shumaila Khan</span></h1>
-<h3 align="center">💻 Front-End Developer | React Enthusiast | UI/UX Learner</h3>
+<h1 align="center">👋 Heyy, I'm <span style="color:#4CAF50;">Shumaila Khan</span></h1>
+<h3 align="center">💻 Front-End Developer | React.js Developer | UI/UX Learner</h3>
 
 ---
 
@@ -65,27 +65,28 @@ I love transforming ideas into visually appealing and functional interfaces that
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NabilaKhan211&show_icons=true&theme=tokyonight" alt="GitHub Stats" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NabilaKhan211&layout=compact&theme=tokyonight" alt="Top Languages" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=Shumaila1641&show_icons=true&theme=tokyonight" alt="Shumaila's GitHub Stats" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shumaila1641&layout=compact&theme=tokyonight" alt="Top Languages" height="160"/>
 </p>
 
 ---
 
 ### 🤝 Connect With Me
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/shumaila-khan-8a242a293/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<p align="center" style="margin-top: 20px;">
+  <a href="https://www.linkedin.com/in/shumaila-khan-8a242a293/" target="_blank">
+    <img src="https://img.icons8.com/color/60/000000/linkedin.png" alt="LinkedIn" style="margin-right: 20px;"/>
   </a>
   <a href="mailto:shumaila1641@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.icons8.com/color/60/000000/gmail-new.png" alt="Email"/>
   </a>
 </p>
 
+
 ---
 
-<!-- <p align="center">
+ <p align="center">
   <img src="https://komarev.com/ghpvc/?username=NabilaKhan211&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views" />
-</p> -->
+</p> 
 
 
