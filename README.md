@@ -18,10 +18,6 @@ Here are some ideas to get you started:
 <h1 align="center">👋 Hi, I'm <span style="color:#4CAF50;">Shumaila Khan</span></h1>
 <h3 align="center">💻 Front-End Developer | React Enthusiast | UI/UX Learner</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Front-End+Developer;React.js+%7C+JavaScript+%7C+HTML5+%7C+CSS3;Building+Responsive+and+Dynamic+Web+Apps;Always+Learning+New+Tech+💡" alt="Typing SVG" />
-</p>
-
 ---
 
 ### 🚀 About Me
@@ -88,8 +84,8 @@ I love transforming ideas into visually appealing and functional interfaces that
 
 ---
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://komarev.com/ghpvc/?username=NabilaKhan211&label=Profile%20Views&color=blueviolet&style=flat" alt="Profile views" />
-</p>
+</p> -->
 
 
