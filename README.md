@@ -31,27 +31,36 @@ I love transforming ideas into visually appealing and functional interfaces that
 
 ### 🧠 Tech Stack
 
-#### 💻 Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+#### 💻 Languages  
+<p align="left">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript" style="margin-right:10px;"/>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5" style="margin-right:10px;"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3"/>
+</p>
 
-#### ⚛️ Frameworks & Libraries
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
+#### ⚛️ Frameworks & Libraries  
+<p align="left">
+  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React" style="margin-right:10px;"/>
+  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=flat&logo=bootstrap&logoColor=white" alt="Bootstrap" style="margin-right:10px;"/>
+  <img src="https://img.shields.io/badge/TailwindCSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white" alt="TailwindCSS"/>
+</p>
 
-#### 🧩 Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github)
-![VS Code](https://img.shields.io/badge/VS%20Code-0078d7?style=flat&logo=visual-studio-code&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black)
-![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white)
+#### 🧩 Tools & Platforms  
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git" style="margin-right:10px;"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub" style="margin-right:10px;"/>
+  <img src="https://img.shields.io/badge/VS%20Code-0078d7?style=flat&logo=visual-studio-code&logoColor=white" alt="VS Code" style="margin-right:10px;"/>
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat&logo=render&logoColor=black" alt="Render" style="margin-right:10px;"/>
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white" alt="Netlify"/>
+</p>
 
-#### 🌐 APIs & Integrations
-![RESTful API](https://img.shields.io/badge/REST%20API-005571?style=flat)
-![Axios](https://img.shields.io/badge/Axios-5A29E4?style=flat)
-![Fetch](https://img.shields.io/badge/Fetch-333333?style=flat)
+#### 🌐 APIs & Integrations  
+<p align="left">
+  <img src="https://img.shields.io/badge/REST%20API-005571?style=flat" alt="REST API" style="margin-right:10px;"/>
+  <img src="https://img.shields.io/badge/Axios-5A29E4?style=flat" alt="Axios" style="margin-right:10px;"/>
+  <img src="https://img.shields.io/badge/Fetch-333333?style=flat" alt="Fetch"/>
+</p>
+
 
 ---
 
@@ -64,7 +73,7 @@ I love transforming ideas into visually appealing and functional interfaces that
 
 ### 🤝 Connect With Me
 
-<p align="center" style="margin-top: 20px;">
+<p style="margin-top: 20px;">
   <a href="https://www.linkedin.com/in/shumaila-khan-8a242a293/" target="_blank">
     <img src="https://img.icons8.com/color/60/000000/linkedin.png" alt="LinkedIn" style="margin-right: 20px;"/>
   </a>
