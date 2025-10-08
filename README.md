@@ -74,13 +74,4 @@ I love transforming ideas into visually appealing and functional interfaces that
 </p>
 
 
----
-
-<p align="center">
-  <a href="https://github.com/Shumaila1641">
-    <img src="https://komarev.com/ghpvc/?username=Shumaila1641&label=✨%20Profile%20Visits&color=6f42c1&style=for-the-badge" alt="Profile Views" />
-  </a>
-</p>
-
-
 
