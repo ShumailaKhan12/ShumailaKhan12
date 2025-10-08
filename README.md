@@ -1,4 +1,3 @@
-## Hi there 👋
 
 <!--
 **ShumailaKhan12/ShumailaKhan12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -15,8 +14,8 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-
-# 👋 Hi, I'm Shumaila Khan!
+<--
+# 👋 Heyy, I'm Shumaila Khan!
 
 I'm a passionate **Front-End Developer** with 1+ years of experience building responsive and user-friendly web applications using **React.js**, **JavaScript**, **HTML5**, and **CSS3**.
 
@@ -38,5 +37,5 @@ I'm a passionate **Front-End Developer** with 1+ years of experience building re
 
 ### 📫 Connect With Me
 - 💼 [LinkedIn](https://www.linkedin.com/in/shumaila-khan-8a242a293/)
-- 📧 Email: shumaila1641@gmail.com
+- 📧 Email: shumaila1641@gmail.com -->
 
